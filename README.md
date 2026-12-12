@@ -17,7 +17,7 @@ python search.py example_problem.txt AS
 
 ## Methods
 
-| <method> | Algorithm |
+| /<method/> | Algorithm |
 | -------- | --------- |
 | DFS | Depth-first search |
 | BFS | Breadth-first search |
