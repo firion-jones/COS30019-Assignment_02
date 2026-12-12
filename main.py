@@ -1,0 +1,43 @@
+import sys
+from src.collect_data_from_file import read_file
+from src.heuristic_calc import heuristic
+from src.algorithms.bfs import bfs
+from src.algorithms.dfs import dfs
+from src.algorithms.a_star import a_star
+
+
+def main():
+    # sys.argv = ["search.py", "<filename>", "<method>"], so it must have 3 items
+    if len(sys.argv) != 3:
+        print("Usage: python search.py <filename> <method>")
+        return
+
+    filename = sys.argv[1]
+    method = sys.argv[2].upper()        # accept dfs, Dfs, DFS ...
+    edges, origin, goals, coords = read_file(filename)
+
+    # Choose the search method the user asked for.
+    if method == "DFS":
+        path, created = dfs(edges, origin, goals)
+    elif method == "BFS":
+        path, created = bfs(edges, origin, goals)
+    elif method == "AS":
+        h = heuristic(coords, goals)
+        path, created = a_star(edges, origin, goals, h)
+    else:
+        print("Unknown method:", method)
+        return
+
+    # Output format required by the assignment:
+    #   filename method
+    #   goal number_of_nodes
+    #   path
+    print(filename, method)
+    if path is None:
+        print("No goal is reachable;", created)
+    else:
+        print(path[-1], created)                  # the goal we reached
+        print(" ".join(str(n) for n in path))     # e.g. "2 1 3 5"
+
+
+main()
