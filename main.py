@@ -21,6 +21,8 @@ def main():
         path, created = dfs(edges, origin, goals)
     elif method == "BFS":
         path, created = bfs(edges, origin, goals)
+    elif method == "GBFS":
+        path, created = gbfs(edges, origin, goals, coords)
     elif method == "AS":
         h = heuristic(coords, goals)
         path, created = a_star(edges, origin, goals, h)
