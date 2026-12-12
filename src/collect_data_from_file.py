@@ -56,9 +56,7 @@ def read_file(filename):
 
     return edges, origin, goals, coords
 
-# ---------------------------------------------------------------
-# 2. CREATE THE NEXT STEPS FROM A PATH  ("expanding" a node)
-# ---------------------------------------------------------------
+
 def get_children(path, edges):
     """Given a path such as [2, 1], return every path one step longer.
 

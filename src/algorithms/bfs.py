@@ -1,3 +1,5 @@
+from src.collect_data_from_file import get_children
+
 def bfs(edges, origin, goals):
     """BREADTH-FIRST SEARCH: always continue from the OLDEST path.
 

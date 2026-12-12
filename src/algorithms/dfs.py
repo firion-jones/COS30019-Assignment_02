@@ -1,3 +1,5 @@
+from src.collect_data_from_file import get_children
+
 def dfs(edges, origin, goals):
     """DEPTH-FIRST SEARCH: always continue from the NEWEST path.
 

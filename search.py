@@ -1,9 +1,11 @@
 import sys
 from src.collect_data_from_file import read_file
-from src.heuristic_calc import heuristic
+from src.heuristic import a_star_heuristic, ida_star_heuristic
 from src.algorithms.bfs import bfs
 from src.algorithms.dfs import dfs
 from src.algorithms.a_star import a_star
+from src.algorithms.ida_star import ida_star
+from src.algorithms.gbfs import gbfs
 
 
 def main():
@@ -17,15 +19,28 @@ def main():
     edges, origin, goals, coords = read_file(filename)
 
     # Choose the search method the user asked for.
-    if method == "DFS":
+    
+    if method == "DFS": # Depth-First Search
         path, created = dfs(edges, origin, goals)
-    elif method == "BFS":
+    
+    elif method == "BFS": # Breadth-First Search
         path, created = bfs(edges, origin, goals)
-    elif method == "GBFS":
+    
+    elif method == "GBFS": # Greedy Best-First Search
         path, created = gbfs(edges, origin, goals, coords)
-    elif method == "AS":
-        h = heuristic(coords, goals)
+    
+    elif method == "AS": # A Star Search
+        h = a_star_heuristic(coords, goals)
         path, created = a_star(edges, origin, goals, h)
+
+    elif method == "CUS1": # Uniform Cost Search
+        print("Uniform Cost Search not implemented")
+        return
+    
+    elif method == "CUS2": # Iterative Deepening A*
+        h = ida_star_heuristic(edges, goals, coords)
+        path, created = ida_star(edges, origin, goals, h)
+    
     else:
         print("Unknown method:", method)
         return

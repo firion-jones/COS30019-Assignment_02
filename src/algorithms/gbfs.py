@@ -1,3 +1,6 @@
+from src.collect_data_from_file import get_children
+from src.heuristic import heuristic
+
 def gbfs(edges, origin, goals, coords):
     """GREEDY-BEST-FIRST SEARCH: 
     always continues from the path that looks closest to a goal, using only the heuristic
