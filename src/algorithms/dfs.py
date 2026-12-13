@@ -1,18 +1,11 @@
 from src.collect_data_from_file import get_children
 
 def dfs(edges, origin, goals):
-    """DEPTH-FIRST SEARCH: always continue from the NEWEST path.
-
-    The frontier works as a STACK (last in, first out), so the search keeps
-    going deeper down one branch. When a branch is a dead end it backs up
-    to the most recent branch that still has options (backtracking).
-
-    Returns (path, created). path is None if no destination can be reached.
-    """
+   
     frontier = [[origin]]    # start with one path containing only the origin
     created = 1              # the origin counts as 1 node created
 
-    while len(frontier) > 0:
+    while len(frontier) > 0:           #Keep looping as long as the frontier has at least one route.
         path = frontier.pop()           # pop() = take the LAST item (newest)
 
         if path[-1] in goals:           # goal test: are we at a destination?
