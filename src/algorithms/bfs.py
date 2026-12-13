@@ -1,14 +1,7 @@
 from src.collect_data_from_file import get_children
 
 def bfs(edges, origin, goals):
-    """BREADTH-FIRST SEARCH: always continue from the OLDEST path.
-
-    The frontier works as a QUEUE (first in, first out), so every path of
-    length 1 is looked at before any of length 2, and so on. This means the
-    first goal it finds is reached in the FEWEST STEPS.
-
-    Returns (path, created). path is None if no destination can be reached.
-    """
+ 
     frontier = [[origin]]
     created = 1
 
