@@ -5,6 +5,7 @@
 * Harrison Jones - 100578691
 * Fletcher Rosenberg - 106504252
 
+## Overview
 Algorithmic implementations designed from our research. 
 
 ## Usage
