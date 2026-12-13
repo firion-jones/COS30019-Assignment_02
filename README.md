@@ -1,5 +1,10 @@
 # COS30019 Assignment 2A
 
+## Members
+* Mark Mansor - 103019481
+* Harrison Jones - 100578691
+* Fletcher Rosenberg - 106504252
+
 Algorithmic implementations designed from our research. 
 
 ## Usage
