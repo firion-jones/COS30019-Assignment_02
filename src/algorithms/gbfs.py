@@ -22,7 +22,7 @@ def gbfs(edges, origin, goals, coords):
             return path, created
     
         # Children are added in ascending order. Ties are broken by the selection code above:
-        # 
+        # equal h -> smaller node number first, then the earlier-added path 
         for child in get_children(path, edges):
             frontier.append(child)
             created += 1
