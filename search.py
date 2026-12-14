@@ -36,7 +36,7 @@ def main():
 
     elif method == "CUS1": # Uniform Cost Search
         path, created = cus1(edges, origin, goals)
-        return
+        
     
     elif method == "CUS2": # Iterative Deepening A*
         h = ida_star_heuristic(edges, goals, coords)
