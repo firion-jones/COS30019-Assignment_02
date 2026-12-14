@@ -6,6 +6,7 @@ from src.algorithms.dfs import dfs
 from src.algorithms.a_star import a_star
 from src.algorithms.ida_star import ida_star
 from src.algorithms.gbfs import gbfs
+from src.algorithms.ucs import cus1
 
 
 def main():
@@ -34,7 +35,7 @@ def main():
         path, created = a_star(edges, origin, goals, h)
 
     elif method == "CUS1": # Uniform Cost Search
-        print("Uniform Cost Search not implemented")
+        path, created = cus1(edges, origin, goals)
         return
     
     elif method == "CUS2": # Iterative Deepening A*
