@@ -1,420 +1,420 @@
-tests\t01_brief_example.txt DFS
+tests/t01_brief_example.txt DFS
 5 7
 2 1 3 5
 
-tests\t01_brief_example.txt BFS
+tests/t01_brief_example.txt BFS
 4 10
 2 1 4
 
-tests\t01_brief_example.txt GBFS
+tests/t01_brief_example.txt GBFS
 5 6
 2 3 5
 
-tests\t01_brief_example.txt AS
+tests/t01_brief_example.txt AS
 4 7
 2 1 4
 
-tests\t01_brief_example.txt CUS1
+tests/t01_brief_example.txt CUS1
 4 11
 2 1 4
 
-tests\t01_brief_example.txt CUS2
+tests/t01_brief_example.txt CUS2
 4 4
 2 1 4
 
-tests\t02_direct_edge.txt DFS
+tests/t02_direct_edge.txt DFS
 2 2
 1 2
 
-tests\t02_direct_edge.txt BFS
+tests/t02_direct_edge.txt BFS
 2 2
 1 2
 
-tests\t02_direct_edge.txt GBFS
+tests/t02_direct_edge.txt GBFS
 2 2
 1 2
 
-tests\t02_direct_edge.txt AS
+tests/t02_direct_edge.txt AS
 2 2
 1 2
 
-tests\t02_direct_edge.txt CUS1
+tests/t02_direct_edge.txt CUS1
 2 2
 1 2
 
-tests\t02_direct_edge.txt CUS2
+tests/t02_direct_edge.txt CUS2
 2 2
 1 2
 
-tests\t03_origin_is_goal.txt DFS
+tests/t03_origin_is_goal.txt DFS
 1 1
 1
 
-tests\t03_origin_is_goal.txt BFS
+tests/t03_origin_is_goal.txt BFS
 1 1
 1
 
-tests\t03_origin_is_goal.txt GBFS
+tests/t03_origin_is_goal.txt GBFS
 1 1
 1
 
-tests\t03_origin_is_goal.txt AS
+tests/t03_origin_is_goal.txt AS
 1 1
 1
 
-tests\t03_origin_is_goal.txt CUS1
+tests/t03_origin_is_goal.txt CUS1
 1 1
 1
 
-tests\t03_origin_is_goal.txt CUS2
+tests/t03_origin_is_goal.txt CUS2
 1 1
 1
 
-tests\t04_unreachable.txt DFS
+tests/t04_unreachable.txt DFS
 No goal is reachable; 2
 
-tests\t04_unreachable.txt BFS
+tests/t04_unreachable.txt BFS
 No goal is reachable; 2
 
-tests\t04_unreachable.txt GBFS
+tests/t04_unreachable.txt GBFS
 No goal is reachable; 2
 
-tests\t04_unreachable.txt AS
+tests/t04_unreachable.txt AS
 No goal is reachable; 2
 
-tests\t04_unreachable.txt CUS1
+tests/t04_unreachable.txt CUS1
 No goal is reachable; 2
 
-tests\t04_unreachable.txt CUS2
+tests/t04_unreachable.txt CUS2
 No goal is reachable; 2
 
-tests\t05_no_outgoing_edges.txt DFS
+tests/t05_no_outgoing_edges.txt DFS
 No goal is reachable; 1
 
-tests\t05_no_outgoing_edges.txt BFS
+tests/t05_no_outgoing_edges.txt BFS
 No goal is reachable; 1
 
-tests\t05_no_outgoing_edges.txt GBFS
+tests/t05_no_outgoing_edges.txt GBFS
 No goal is reachable; 1
 
-tests\t05_no_outgoing_edges.txt AS
+tests/t05_no_outgoing_edges.txt AS
 No goal is reachable; 1
 
-tests\t05_no_outgoing_edges.txt CUS1
+tests/t05_no_outgoing_edges.txt CUS1
 No goal is reachable; 1
 
-tests\t05_no_outgoing_edges.txt CUS2
+tests/t05_no_outgoing_edges.txt CUS2
 No goal is reachable; 1
 
-tests\t06_one_way_edge.txt DFS
+tests/t06_one_way_edge.txt DFS
 3 3
 1 2 3
 
-tests\t06_one_way_edge.txt BFS
+tests/t06_one_way_edge.txt BFS
 3 3
 1 2 3
 
-tests\t06_one_way_edge.txt GBFS
+tests/t06_one_way_edge.txt GBFS
 3 3
 1 2 3
 
-tests\t06_one_way_edge.txt AS
+tests/t06_one_way_edge.txt AS
 3 3
 1 2 3
 
-tests\t06_one_way_edge.txt CUS1
+tests/t06_one_way_edge.txt CUS1
 3 3
 1 2 3
 
-tests\t06_one_way_edge.txt CUS2
+tests/t06_one_way_edge.txt CUS2
 3 4
 1 2 3
 
-tests\t07_cycle.txt DFS
+tests/t07_cycle.txt DFS
 4 4
 1 2 3 4
 
-tests\t07_cycle.txt BFS
+tests/t07_cycle.txt BFS
 4 4
 1 2 3 4
 
-tests\t07_cycle.txt GBFS
+tests/t07_cycle.txt GBFS
 4 4
 1 2 3 4
 
-tests\t07_cycle.txt AS
+tests/t07_cycle.txt AS
 4 4
 1 2 3 4
 
-tests\t07_cycle.txt CUS1
+tests/t07_cycle.txt CUS1
 4 4
 1 2 3 4
 
-tests\t07_cycle.txt CUS2
+tests/t07_cycle.txt CUS2
 4 5
 1 2 3 4
 
-tests\t08_three_destinations.txt DFS
+tests/t08_three_destinations.txt DFS
 4 5
 1 2 4
 
-tests\t08_three_destinations.txt BFS
+tests/t08_three_destinations.txt BFS
 4 7
 1 2 4
 
-tests\t08_three_destinations.txt GBFS
+tests/t08_three_destinations.txt GBFS
 4 5
 1 2 4
 
-tests\t08_three_destinations.txt AS
+tests/t08_three_destinations.txt AS
 4 5
 1 2 4
 
-tests\t08_three_destinations.txt CUS1
+tests/t08_three_destinations.txt CUS1
 4 7
 1 2 4
 
-tests\t08_three_destinations.txt CUS2
+tests/t08_three_destinations.txt CUS2
 4 3
 1 2 4
 
-tests\t09_cheap_long_vs_short_expensive.txt DFS
+tests/t09_cheap_long_vs_short_expensive.txt DFS
 5 4
 1 2 5
 
-tests\t09_cheap_long_vs_short_expensive.txt BFS
+tests/t09_cheap_long_vs_short_expensive.txt BFS
 5 5
 1 2 5
 
-tests\t09_cheap_long_vs_short_expensive.txt GBFS
+tests/t09_cheap_long_vs_short_expensive.txt GBFS
 5 4
 1 2 5
 
-tests\t09_cheap_long_vs_short_expensive.txt AS
+tests/t09_cheap_long_vs_short_expensive.txt AS
 5 5
 1 3 4 5
 
-tests\t09_cheap_long_vs_short_expensive.txt CUS1
+tests/t09_cheap_long_vs_short_expensive.txt CUS1
 5 6
 1 3 4 5
 
-tests\t09_cheap_long_vs_short_expensive.txt CUS2
+tests/t09_cheap_long_vs_short_expensive.txt CUS2
 5 3
 1 2 5
 
-tests\t10_greedy_trap.txt DFS
+tests/t10_greedy_trap.txt DFS
 6 6
 1 2 3 7 6
 
-tests\t10_greedy_trap.txt BFS
+tests/t10_greedy_trap.txt BFS
 6 8
 1 4 5 6
 
-tests\t10_greedy_trap.txt GBFS
+tests/t10_greedy_trap.txt GBFS
 6 6
 1 2 3 7 6
 
-tests\t10_greedy_trap.txt AS
+tests/t10_greedy_trap.txt AS
 6 6
 1 4 5 6
 
-tests\t10_greedy_trap.txt CUS1
+tests/t10_greedy_trap.txt CUS1
 6 7
 1 4 5 6
 
-tests\t10_greedy_trap.txt CUS2
+tests/t10_greedy_trap.txt CUS2
 6 11
 1 4 5 6
 
-tests\t11_tie_smaller_node.txt DFS
+tests/t11_tie_smaller_node.txt DFS
 9 4
 1 2 9
 
-tests\t11_tie_smaller_node.txt BFS
+tests/t11_tie_smaller_node.txt BFS
 9 5
 1 2 9
 
-tests\t11_tie_smaller_node.txt GBFS
+tests/t11_tie_smaller_node.txt GBFS
 9 4
 1 2 9
 
-tests\t11_tie_smaller_node.txt AS
+tests/t11_tie_smaller_node.txt AS
 9 4
 1 2 9
 
-tests\t11_tie_smaller_node.txt CUS1
+tests/t11_tie_smaller_node.txt CUS1
 9 5
 1 2 9
 
-tests\t11_tie_smaller_node.txt CUS2
+tests/t11_tie_smaller_node.txt CUS2
 9 3
 1 2 9
 
-tests\t12_tie_chronological.txt DFS
+tests/t12_tie_chronological.txt DFS
 9 5
 1 2 4 9
 
-tests\t12_tie_chronological.txt BFS
+tests/t12_tie_chronological.txt BFS
 9 7
 1 2 4 9
 
-tests\t12_tie_chronological.txt GBFS
+tests/t12_tie_chronological.txt GBFS
 9 6
 1 2 4 9
 
-tests\t12_tie_chronological.txt AS
+tests/t12_tie_chronological.txt AS
 9 6
 1 2 4 9
 
-tests\t12_tie_chronological.txt CUS1
+tests/t12_tie_chronological.txt CUS1
 9 7
 1 2 4 9
 
-tests\t12_tie_chronological.txt CUS2
+tests/t12_tie_chronological.txt CUS2
 9 10
 1 2 4 9
 
-tests\t13_tie_chronological_cost.txt DFS
+tests/t13_tie_chronological_cost.txt DFS
 5 6
 1 2 4 5
 
-tests\t13_tie_chronological_cost.txt BFS
+tests/t13_tie_chronological_cost.txt BFS
 5 9
 1 2 4 5
 
-tests\t13_tie_chronological_cost.txt GBFS
+tests/t13_tie_chronological_cost.txt GBFS
 5 6
 1 2 4 5
 
-tests\t13_tie_chronological_cost.txt AS
+tests/t13_tie_chronological_cost.txt AS
 5 7
-1 2 4 5
+1 3 4 5
 
-tests\t13_tie_chronological_cost.txt CUS1
+tests/t13_tie_chronological_cost.txt CUS1
 5 9
 1 3 4 5
 
-tests\t13_tie_chronological_cost.txt CUS2
+tests/t13_tie_chronological_cost.txt CUS2
 5 4
 1 2 4 5
 
-tests\t14_dead_end_backtrack.txt DFS
+tests/t14_dead_end_backtrack.txt DFS
 5 5
 1 4 5
 
-tests\t14_dead_end_backtrack.txt BFS
+tests/t14_dead_end_backtrack.txt BFS
 5 5
 1 4 5
 
-tests\t14_dead_end_backtrack.txt GBFS
+tests/t14_dead_end_backtrack.txt GBFS
 5 5
 1 4 5
 
-tests\t14_dead_end_backtrack.txt AS
+tests/t14_dead_end_backtrack.txt AS
 5 5
 1 4 5
 
-tests\t14_dead_end_backtrack.txt CUS1
+tests/t14_dead_end_backtrack.txt CUS1
 5 5
 1 4 5
 
-tests\t14_dead_end_backtrack.txt CUS2
+tests/t14_dead_end_backtrack.txt CUS2
 5 5
 1 4 5
 
-tests\t15_numeric_node_order.txt DFS
+tests/t15_numeric_node_order.txt DFS
 20 4
 1 9 20
 
-tests\t15_numeric_node_order.txt BFS
+tests/t15_numeric_node_order.txt BFS
 20 5
 1 9 20
 
-tests\t15_numeric_node_order.txt GBFS
+tests/t15_numeric_node_order.txt GBFS
 20 4
 1 9 20
 
-tests\t15_numeric_node_order.txt AS
+tests/t15_numeric_node_order.txt AS
 20 5
 1 9 20
 
-tests\t15_numeric_node_order.txt CUS1
+tests/t15_numeric_node_order.txt CUS1
 20 5
 1 9 20
 
-tests\t15_numeric_node_order.txt CUS2
+tests/t15_numeric_node_order.txt CUS2
 20 3
 1 9 20
 
-tests\t16_one_destination_unreachable.txt DFS
+tests/t16_one_destination_unreachable.txt DFS
 4 3
 1 2 4
 
-tests\t16_one_destination_unreachable.txt BFS
+tests/t16_one_destination_unreachable.txt BFS
 4 3
 1 2 4
 
-tests\t16_one_destination_unreachable.txt GBFS
+tests/t16_one_destination_unreachable.txt GBFS
 4 3
 1 2 4
 
-tests\t16_one_destination_unreachable.txt AS
+tests/t16_one_destination_unreachable.txt AS
 4 3
 1 2 4
 
-tests\t16_one_destination_unreachable.txt CUS1
+tests/t16_one_destination_unreachable.txt CUS1
 4 3
 1 2 4
 
-tests\t16_one_destination_unreachable.txt CUS2
+tests/t16_one_destination_unreachable.txt CUS2
 4 4
 1 2 4
 
-tests\t17_medium_grid.txt DFS
+tests/t17_medium_grid.txt DFS
 12 18
 1 2 3 4 8 7 6 5 9 10 11 12
 
-tests\t17_medium_grid.txt BFS
+tests/t17_medium_grid.txt BFS
 12 67
 1 2 3 4 8 12
 
-tests\t17_medium_grid.txt GBFS
+tests/t17_medium_grid.txt GBFS
 12 12
 1 2 3 7 8 12
 
-tests\t17_medium_grid.txt AS
+tests/t17_medium_grid.txt AS
 12 18
-1 5 6 7 8 12
+1 5 6 10 11 12
 
-tests\t17_medium_grid.txt CUS1
+tests/t17_medium_grid.txt CUS1
 12 80
 1 5 6 10 11 12
 
-tests\t17_medium_grid.txt CUS2
+tests/t17_medium_grid.txt CUS2
 12 11
 1 2 3 4 8 12
 
-tests\t18_larger_graph.txt DFS
+tests/t18_larger_graph.txt DFS
 20 15
 1 3 8 9 20
 
-tests\t18_larger_graph.txt BFS
+tests/t18_larger_graph.txt BFS
 20 26
 1 3 20
 
-tests\t18_larger_graph.txt GBFS
+tests/t18_larger_graph.txt GBFS
 20 9
 1 8 20
 
-tests\t18_larger_graph.txt AS
+tests/t18_larger_graph.txt AS
 20 13
 1 3 20
 
-tests\t18_larger_graph.txt CUS1
+tests/t18_larger_graph.txt CUS1
 20 27
 1 3 20
 
-tests\t18_larger_graph.txt CUS2
+tests/t18_larger_graph.txt CUS2
 20 10
 1 3 20
 
